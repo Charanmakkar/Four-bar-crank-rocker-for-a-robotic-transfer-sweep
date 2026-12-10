@@ -1,0 +1,29 @@
+Ideal planar four-bar simulation; positive intersection of A and D circles.
+Angles are degrees; lengths and coordinates are millimetres.
+Input: theta = 60 degrees/s CCW; one revolution takes 6 s.
+Numerical sweep: 36001 samples, theta 0 to 360 inclusive, step 0.01 degrees.
+Python 3.13.2, NumPy 2.5.2, Matplotlib 3.11.1.
+
+Original
+Angle min/max/range = 92.046713, 143.817713, 51.771000 deg
+Input theta at min/max = 35.66, 223.53 deg
+B x bounds = 43.500000, 97.500000 mm
+B y bounds = 41.324932, 69.955343 mm
+Transmission angle min/max = 49.994799, 108.030535 deg; min acute = 49.994799 deg
+theta 0 deg: A=(30.0000, 0.0000), B=(87.8571, 68.9387), phi=99.9896 deg
+theta 120 deg: A=(-15.0000, 25.9808), B=(67.4828, 61.9890), phi=117.6799 deg
+theta 240 deg: A=(-15.0000, -25.9808), B=(43.9920, 41.9894), phi=143.1410 deg
+theta 330 deg: A=(25.9808, -15.0000), B=(70.2462, 63.3618), phi=115.1541 deg
+theta 360 deg: A=(30.0000, -0.0000), B=(87.8571, 68.9387), phi=99.9896 deg
+
+Modified
+Angle min/max/range = 87.031569, 156.873926, 69.842356 deg
+Input theta at min/max = 34.00, 217.66 deg
+B x bounds = 35.625000, 103.625000 mm
+B y bounds = 27.492897, 70.000000 mm
+Transmission angle min/max = 44.243052, 128.913857 deg; min acute = 44.243052 deg
+theta 0 deg: A=(40.0000, 0.0000), B=(89.3750, 69.1889), phi=98.7304 deg
+theta 120 deg: A=(-20.0000, 34.6410), B=(61.5789, 58.5134), phi=123.2898 deg
+theta 240 deg: A=(-20.0000, -34.6410), B=(36.3058, 29.0352), phi=155.4940 deg
+theta 330 deg: A=(34.6410, -20.0000), B=(63.7269, 59.8687), phi=121.2107 deg
+theta 360 deg: A=(40.0000, -0.0000), B=(89.3750, 69.1889), phi=98.7304 deg
